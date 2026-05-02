@@ -1,0 +1,16 @@
+Page 05 title for internal use only: Calling It Fake Is Not Enough.
+
+Reference images: Image 1 is Lin Wen. Keep Lin recognizable behind the crowd, watching and restrained.
+
+Story function: Lin learns that truth without replacement fails in a desperate market. A buyer challenges Old Hu, but the crowd protects the seller because he offers something cheap to do.
+
+Suggested layout: 9 panels. Cross-cut between the fake object, coins already taken, Old Hu's mouth, worried buyer faces, and Lin behind the crowd. The page should make the buyers sympathetic.
+
+Environment and objects: tight ring of people, bamboo tray, wavering oil lamp, unclosed talisman lines, gray powder, small coins, Lin half-hidden at the back.
+
+Render these exact English texts only:
+"If you want real medicine, why not pay Zhao prices?"
+"Every family only needs to last one more breath."
+"Lin Wen? You came too?"
+
+Composition constraints: do not mock the buyers. Their fear is real. Lin remains silent because he has no better offer yet.

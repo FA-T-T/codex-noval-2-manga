@@ -1,0 +1,17 @@
+Page 03 title for internal use only: The Night Market Sells Fear.
+
+Reference images: Image 1 is Lin Wen. Preserve Lin Wen's face construction, thin adolescent build, plain worn cloth, and observant withheld eyes.
+
+Story function: Lin enters the crowded night market and sees that every stall is selling a different version of the same anxiety after measurement day. This is not random superstition; the market has adapted to the school test.
+
+Suggested layout: 8 panels. Use many small observation panels: oil lamps, damp spring paper, food smoke, cheap talisman trays, gray powder packets, worried parents, newly tested children, and Lin's eyes connecting the pattern. Old Hu's stall appears at the end as the clearest false door.
+
+Environment and objects: hot crowded market, wet paper signs, stale incense, food smoke, cheap yellow talismans, gray packets, little red referral slips, poor families counting coins.
+
+Render these exact English texts only:
+"First breath made smooth."
+"Three sheets, and sleep comes."
+"Chest tight after testing? Try this."
+"They are not selling charms. They are selling sleep."
+
+Composition constraints: no readable random signs beyond the listed text. The crowd should feel trapped, not foolish.

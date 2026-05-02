@@ -1,0 +1,17 @@
+Page 04 title for internal use only: A One-Coin Experiment.
+
+Reference images: Image 1 is Lin Wen. Preserve Lin Wen's identity, thin build, plain worn cloth, and controlled suspicious gaze.
+
+Story function: Lin buys the fake talisman as a test, not because he believes. Old Hu sells to newly classified children and frightened families. The fake is cheap enough to be chosen.
+
+Suggested layout: 7 panels. Keep hands, coin, paper texture, and crowd pressure central. Show Old Hu's bamboo tray, thin yellow talisman paper, an oil lamp, a poor shoulder-blade boy, anxious women, and Lin watching the paper edge rather than the seller's face.
+
+Environment and objects: bamboo tray, thin talisman with unclosed red lines, gray powder packet, red referral slip, one small coin, bodies pressing close around the stall.
+
+Render these exact English texts only:
+"How do I use it?"
+"Stick it before sleep. Burn the ash at dawn. Come back in three days."
+"Does it really work?"
+"Useful or not, it beats holding empty air."
+
+Composition constraints: Old Hu should look practical and practiced, not cartoonishly evil. Lin's anger is held in the eyes and hands.

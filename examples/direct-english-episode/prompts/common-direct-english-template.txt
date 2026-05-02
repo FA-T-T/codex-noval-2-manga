@@ -1,0 +1,13 @@
+Intended use: final production manga page for Episode 01, rendered directly with English dialogue inside the image. Generate a complete new page, not a character sheet, not a storyboard draft, and not an edit of the reference sheet layout.
+
+Reference authority: use the supplied reference images only for character identity, silhouette, face construction, age, body mass, costume layering, and recurring marks. Do not copy their white-background sheet layout. Do not use any storyboard, scene, prop, or panel reference.
+
+Style lock: pure black-and-white Japanese manga ink drawing on a clean white page field. Heavy expressive black linework, visible hand-drawn ink pressure, sharp contour lines, sparse solid black masses, parallel hatching and crosshatching only, crisp white negative space, practical grounded bodies, specific tired faces, worn cloth, paper fibers, mud, dust, and wood grain rendered with lines. Colored references are identity and construction only; ignore all hue, saturation, palette, colored light, glow, and digital beauty cues. No color, no gray wash, no soft gradients, no airbrush, no glossy digital painting, no photoreal texture, no 3D lighting, no vector-clean line, no cute chibi proportions, no decorative fake text, no watermark, no logo.
+
+Strict ink addendum: pure black ink strokes on white paper only. Clothing and skin stay white except for black contour lines, seams, scratches, dirt marks, visible hatching strokes, and sparse solid blacks. No gray fill, no pencil shading, no charcoal tone, no screentone fields, no midtone fabric fill, no skin midtone, no smudge.
+
+Page construction: choose an effective manga panel layout for the story beat, between 1 and 15 panels. Use clean gutters, strong reading order, and readable balloon placement. Let the model compose backgrounds, props, crowd bodies, and camera angles from the page brief.
+
+Text policy: all visible text must be English only. Render only the exact quoted dialogue, caption, or sign text listed for the page. No Chinese characters, no pseudo-Asian decorative writing, no random letters, no extra sound effects unless listed. If talismans, slips, ledgers, shop papers, labels, or signs appear but their text is not explicitly quoted for the page, draw them as blank paper, ruled lines, abstract seals, or non-language ink strokes, never as readable characters. Keep lettering bold, black, hand-lettered manga style, large enough to read at 1088x1536.
+
+Negative constraints: no color, no gray painterly haze, no digital tone, no soft cinematic lighting, no fantasy aura, no magical glow, no glossy skin, no heroic poster pose, no comedic chibi exaggeration, no fake Chinese text, no random signage, no watermark, no logo.

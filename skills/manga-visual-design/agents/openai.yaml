@@ -1,0 +1,6 @@
+interface:
+  display_name: "Manga Design"
+  short_description: "Shared DESIGN and style anchors"
+  default_prompt: "Use $manga-visual-design to create the project DESIGN.md, character references, and optional scene or prop briefs for direct manga rendering."
+policy:
+  allow_implicit_invocation: true

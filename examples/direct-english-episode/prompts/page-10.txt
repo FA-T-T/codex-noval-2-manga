@@ -1,0 +1,16 @@
+Page 10 title for internal use only: The Road to the Mine.
+
+Reference images: Image 1 is Lin Wen. Image 2 is the Zhou brothers sheet; use Zhou Xiaoman as the second boy. Keep both boys small against the workers and carts.
+
+Story function: The mine economy swallows individual choice. Zhou walks toward the mine; Lin follows. The mine mouth comes into view as a system larger than either boy.
+
+Suggested layout: 5 panels. Use wider frames and walking pressure: road dust, carts, coughing workers, Zhao flag or mine marker before the mine mouth, boys moving in the worker current.
+
+Environment and objects: road dust, carts, old coughing workers, mine lamp straps, patches in Zhou's hand, Lin's red slip, mine approach in the distance.
+
+Render these exact English texts only:
+"I can only say it is wrong."
+"Wrong does not pay for lamp oil."
+"Move. Late means half a lamp cut."
+
+Composition constraints: show advice without cost-bearing as weak. Lin and Zhou should be visually small against the mine approach.

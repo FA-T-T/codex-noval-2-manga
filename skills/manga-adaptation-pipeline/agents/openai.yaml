@@ -1,0 +1,6 @@
+interface:
+  display_name: "Manga Pipeline"
+  short_description: "Story-first manga production controller"
+  default_prompt: "Use $manga-adaptation-pipeline to build a manga project through script adaptation, visual design, direct page prompts, and quota-aware rendering."
+policy:
+  allow_implicit_invocation: true

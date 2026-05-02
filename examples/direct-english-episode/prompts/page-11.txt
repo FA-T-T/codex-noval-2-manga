@@ -1,0 +1,17 @@
+Page 11 title for internal use only: The Point-Class Shed.
+
+Reference images: Image 1 is Lin Wen. Image 2 is the Zhou brothers sheet; use Zhou Xiaoman from this sheet. Image 3 is adult Zhou Dahe; use it for the miner brother stepping forward with the chest patch. Preserve all character identities but generate a new page composition.
+
+Story function: The patch becomes an official ledger entry. Lu Qi reads names and debts at the mine queue. Lin sees that the mine is inside the patch economy, not outside it.
+
+Suggested layout: 9 panels. Use rapid ledger details and worker bodies: black ledger, abacus, wood tags, chest patches, side-shed issue sign, Lu Qi's procedural face, Zhou Dahe stepping forward.
+
+Environment and objects: point-class shed, black ledger, abacus, wood tags, side shed sign, mine lamp tags, stable-breath patches, miners compressed in line.
+
+Render these exact English texts only:
+"Stable-breath patch, four li. Same as today."
+"If the mine issues it, is it still private?"
+"Names first. Questions later."
+"ISSUED ON CREDIT"
+
+Composition constraints: the ledger and the sign are central evidence. Zhou Dahe steps forward with the patch already on his chest. The mine clerk should look clean and procedural, not like a bandit.

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Manga Prompts"
+  short_description: "Direct GPT Image page prompt gates"
+  default_prompt: "Use $manga-image-prompt to write reviewed GPT Image 2 manga page prompts from DESIGN.md, page scripts, and character references."
+policy:
+  allow_implicit_invocation: true

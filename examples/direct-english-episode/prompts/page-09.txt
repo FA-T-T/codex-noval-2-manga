@@ -1,0 +1,17 @@
+Page 09 title for internal use only: Stable-Breath Patches at North Market.
+
+Reference images: Image 1 is Lin Wen. Image 2 is the Zhou brothers sheet; use Zhou Xiaoman as the second boy. Preserve Zhou's worry and rough mine-family clothing.
+
+Story function: The fake-road product transforms into a mine-specific patch. Dawn at North Market. Feng Po sells stable-breath patches to Zhou Xiaoman, and Zhou buys despite Lin's warning.
+
+Suggested layout: 7 panels. Open cold and sparse, then close on the patch leaving the stall. Show the language narrowing from vague comfort to survival for today.
+
+Environment and objects: cold North Market wind, gray-yellow patch tray, brown glue jar, iron glue spoon, early mine traffic, stable-breath patch, red referral slip from Old Hu.
+
+Render these exact English texts only:
+"Your life hangs on your chest. Still saving coins?"
+"It does not ease breath. It hides the warning."
+"Will you take my brother's shift?"
+"If he misses today, the debt comes first."
+
+Composition constraints: the patch must look mundane, ugly, damp, and cheap. Avoid magic glow or medical authority.

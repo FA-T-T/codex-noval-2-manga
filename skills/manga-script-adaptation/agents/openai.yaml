@@ -1,0 +1,6 @@
+interface:
+  display_name: "Manga Script"
+  short_description: "Detailed direct-render manga scripting"
+  default_prompt: "Use $manga-script-adaptation to convert the selected prose chapters into a detailed manga page script with page rhythm, dialogue functions, and continuity locks."
+policy:
+  allow_implicit_invocation: true
